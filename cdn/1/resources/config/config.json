@@ -1,0 +1,896 @@
+{
+  "pages": {
+    "page_0": {
+      "id": "page_0",
+      "mode": "FIT_WINDOW",
+      "type": "NORMAL",
+      "layout": {
+        "LARGE": "layout_0",
+        "MEDIUM": "layout_2",
+        "SMALL": "layout_4"
+      },
+      "isDefault": true,
+      "isVisible": true,
+      "label": "Page"
+    }
+  },
+  "layouts": {
+    "layout_0": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_1",
+          "bbox": {
+            "left": "0.0%",
+            "right": "26.6%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "73.4%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": true,
+              "bottom": false
+            }
+          }
+        },
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_5",
+          "bbox": {
+            "left": "73.9%",
+            "right": "-0.1%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "26.2%",
+            "height": "100.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": true,
+              "bottom": false
+            }
+          }
+        }
+      },
+      "order": [
+        "0",
+        "1"
+      ]
+    },
+    "layout_1": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_4",
+          "bbox": {
+            "left": "8.1%",
+            "right": "65.4%",
+            "top": "0.0%",
+            "bottom": "78.6%",
+            "width": "26.5%",
+            "height": "21.4%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Map FixedLayout",
+      "order": [
+        "0"
+      ]
+    },
+    "layout_2": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_1",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "31.2%",
+            "width": "100.0%",
+            "height": "68.8%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": false,
+              "bottom": true
+            }
+          }
+        },
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_5",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "68.9%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "31.1%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": true,
+              "bottom": false
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "0",
+        "1"
+      ]
+    },
+    "layout_3": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_4",
+          "bbox": {
+            "left": "8.1%",
+            "right": "17.2%",
+            "top": "0.0%",
+            "bottom": "84.3%",
+            "width": "74.7%",
+            "height": "15.7%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Map FixedLayout",
+      "order": [
+        "0"
+      ]
+    },
+    "layout_4": {
+      "type": "FIXED",
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_1",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "30.8%",
+            "width": "100.0%",
+            "height": "69.2%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": true,
+              "right": false,
+              "top": false,
+              "bottom": true
+            }
+          }
+        },
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "widget_5",
+          "bbox": {
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "69.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "31.0%"
+          },
+          "setting": {
+            "autoProps": {
+              "right": false,
+              "left": true,
+              "top": true,
+              "bottom": false
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "order": [
+        "0",
+        "1"
+      ]
+    },
+    "layout_5": {
+      "content": {
+        "0": {
+          "type": "WIDGET",
+          "widgetId": "widget_4",
+          "bbox": {
+            "left": "8.1%",
+            "right": "34.1%",
+            "top": "0.0%",
+            "bottom": "78.6%",
+            "width": "57.8%",
+            "height": "21.4%"
+          },
+          "setting": {
+            "autoProps": {
+              "left": false,
+              "right": true,
+              "top": false,
+              "bottom": true
+            },
+            "vCenter": false,
+            "hCenter": false
+          }
+        }
+      },
+      "type": "FIXED",
+      "label": "Map FixedLayout",
+      "order": [
+        "0"
+      ]
+    }
+  },
+  "exbVersion": "1.20.0",
+  "mainSizeMode": "LARGE",
+  "theme": "themes/master/",
+  "forBuilderAttributes": {
+    "lockLayout": false
+  },
+  "template": "blankfullscreen",
+  "widgets": {
+    "widget_1": {
+      "uri": "widgets/arcgis/arcgis-map/",
+      "version": "1.20.0",
+      "label": "Map",
+      "config": {
+        "toolConfig": {
+          "canZoom": true,
+          "canHome": true,
+          "canSearch": true,
+          "canNavigation": true
+        },
+        "isUseCustomMapState": false,
+        "initialMapDataSourceID": "dataSource_1",
+        "initialMapState": null,
+        "scaleRange": null,
+        "customLODs": null
+      },
+      "id": "widget_1",
+      "layouts": {
+        "MapFixedLayout": {
+          "LARGE": "layout_1",
+          "MEDIUM": "layout_3",
+          "SMALL": "layout_5"
+        }
+      },
+      "dataActions": {
+        "showOnMap": {
+          "config": {
+            "isUseCustomSymbol": true,
+            "isOperationalLayer": true,
+            "symbolOption": {
+              "pointSymbol": {
+                "type": "esriSMS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "angle": 0,
+                "xoffset": 0,
+                "yoffset": 0,
+                "size": 12,
+                "style": "esriSMSCircle",
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                }
+              },
+              "polylineSymbol": {
+                "type": "esriSLS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "width": 0.75,
+                "style": "esriSLSSolid"
+              },
+              "polygonSymbol": {
+                "type": "esriSFS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                },
+                "style": "esriSFSSolid"
+              }
+            }
+          }
+        }
+      },
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1",
+          "mainDataSourceId": "dataSource_1"
+        }
+      ]
+    },
+    "widget_4": {
+      "uri": "widgets/common/select/",
+      "version": "1.20.0",
+      "label": "Select",
+      "config": {
+        "useMap": true,
+        "dataAttributeInfo": {
+          "allowGenerated": false,
+          "dataSourceItems": []
+        },
+        "mapInfo": {
+          "widget_1-dataSource_1": {
+            "syncWithMap": false,
+            "allowGenerated": true,
+            "enableAttributeSelection": false,
+            "dataSourceItems": [
+              {
+                "uid": "be5c45f0-f408-11f1-b30b-3dbc326a4097",
+                "sqlHint": "",
+                "useDataSource": {
+                  "dataSourceId": "dataSource_1-1a256439765-layer-2-1a25643992d-layer-4",
+                  "mainDataSourceId": "dataSource_1-1a256439765-layer-2-1a25643992d-layer-4",
+                  "rootDataSourceId": "dataSource_1"
+                },
+                "sqlExpression": null,
+                "jimuLayerViewId": "widget_1-dataSource_1-1a256439765-layer-2-1a25643992d-layer-4"
+              }
+            ]
+          }
+        },
+        "interactiveTools": {
+          "tools": [
+            "polygon",
+            "point"
+          ],
+          "partiallyWithin": true,
+          "defaultTool": "polygon",
+          "activateByDefault": true
+        },
+        "spatialSelection": {
+          "enable": false,
+          "useDataSources": [],
+          "relationships": [
+            "Intersects"
+          ],
+          "buffer": {
+            "enable": false,
+            "distance": 0,
+            "unit": "Meters"
+          }
+        }
+      },
+      "id": "widget_4",
+      "useMapWidgetIds": [
+        "widget_1"
+      ],
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1-1a256439765-layer-2-1a25643992d-layer-4",
+          "mainDataSourceId": "dataSource_1-1a256439765-layer-2-1a25643992d-layer-4",
+          "rootDataSourceId": "dataSource_1"
+        }
+      ],
+      "dataActions": {
+        "showOnMap": {
+          "config": {
+            "isUseCustomSymbol": true,
+            "isOperationalLayer": true,
+            "symbolOption": {
+              "pointSymbol": {
+                "type": "esriSMS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "angle": 0,
+                "xoffset": 0,
+                "yoffset": 0,
+                "size": 12,
+                "style": "esriSMSCircle",
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                }
+              },
+              "polylineSymbol": {
+                "type": "esriSLS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "width": 0.75,
+                "style": "esriSLSSolid"
+              },
+              "polygonSymbol": {
+                "type": "esriSFS",
+                "color": [
+                  255,
+                  255,
+                  0,
+                  150
+                ],
+                "outline": {
+                  "type": "esriSLS",
+                  "color": [
+                    255,
+                    255,
+                    0,
+                    150
+                  ],
+                  "width": 1,
+                  "style": "esriSLSSolid"
+                },
+                "style": "esriSFSSolid"
+              }
+            }
+          }
+        }
+      }
+    },
+    "widget_5": {
+      "uri": "widgets/pmp-application-tracking-collector/",
+      "version": "1.0.0",
+      "label": "PMP application collector",
+      "config": {
+        "treatmentAreas": {
+          "guidField": "GlobalID"
+        },
+        "treatmentApplications": {
+          "guidField": "GlobalID",
+          "licensedApplicatorField": "licensed_applicator",
+          "dateField": "date_time",
+          "chemicalField": "chemical_name",
+          "applicationMethodField": "application_method",
+          "applicationRateField": "application_rate",
+          "applicationUnitField": "application_unit",
+          "commentField": "comments",
+          "temperatureField": "temperature",
+          "windSpeedField": "wind_speed",
+          "windDirectionField": "wind_dir"
+        },
+        "applicationAreas": {
+          "guidField": "GlobalID",
+          "treatmentAreaGUIDField": "Treatment_Area_GUID",
+          "treatmentApplicationGUIDField": "Treatment_Application_GUID"
+        },
+        "weatherTable": {
+          "timeField": "time",
+          "temperatureField": "airtf_avg",
+          "windSpeedField": "ws_ms_max",
+          "windDirectionField": "winddirc"
+        },
+        "options": {
+          "chemical": [
+            {
+              "label": "AXXE (70299-23)",
+              "value": "AXXE (70299-23)"
+            },
+            {
+              "label": "Fiesta Turf Weed Killer (67702-26)",
+              "value": "Fiesta Turf Weed Killer (67702-26)"
+            },
+            {
+              "label": "Finalsan (67702-8)",
+              "value": "Finalsan (67702-8)"
+            },
+            {
+              "label": "Garlon 3A (62719-37)",
+              "value": "Garlon 3A (62719-37)"
+            },
+            {
+              "label": "Garlon 4 (62719-40)",
+              "value": "Garlon 4 (62719-40)"
+            },
+            {
+              "label": "Habitat (241-426-67690)",
+              "value": "Habitat (241-426-67690)"
+            },
+            {
+              "label": "Milestone (62719-519)",
+              "value": "Milestone (62719-519)"
+            },
+            {
+              "label": "Q4 Plus (2217-930)",
+              "value": "Q4 Plus (2217-930)"
+            },
+            {
+              "label": "Ranger Pro (524-517)",
+              "value": "Ranger Pro (524-517)"
+            },
+            {
+              "label": "Repellex (85493-3)",
+              "value": "Repellex (85493-3)"
+            },
+            {
+              "label": "Rodeo (62719-324)",
+              "value": "Rodeo (62719-324)"
+            },
+            {
+              "label": "RoundUP Powermax (524-549)",
+              "value": "RoundUP Powermax (524-549)"
+            },
+            {
+              "label": "Spring Valley 17-0-0 plus .37 Prodiamine (53883-172)",
+              "value": "Spring Valley 17-0-0 plus .37 Prodiamine (53883-172)"
+            },
+            {
+              "label": "Tordon 22K (62719-6)",
+              "value": "Tordon 22K (62719-6)"
+            },
+            {
+              "label": "Transline (62719-259)",
+              "value": "Transline (62719-259)"
+            },
+            {
+              "label": "Triplet SF Selective (228-312)",
+              "value": "Triplet SF Selective (228-312)"
+            },
+            {
+              "label": "Other",
+              "value": "__OTHER__"
+            }
+          ],
+          "applicator": [
+            {
+              "label": "Benjamin Velani - 20289686",
+              "value": "Benjamin Velani - 20289686"
+            },
+            {
+              "label": "Corey Kaderlik - 20086198",
+              "value": "Corey Kaderlik - 20086198"
+            },
+            {
+              "label": "Darrel Topitzhofer - 20226238",
+              "value": "Darrel Topitzhofer - 20226238"
+            },
+            {
+              "label": "Devin Gehrke - 20262086",
+              "value": "Devin Gehrke - 20262086"
+            },
+            {
+              "label": "Erik Meyers - 20237514",
+              "value": "Erik Meyers - 20237514"
+            },
+            {
+              "label": "Ferin Davis Anderson - 20182230",
+              "value": "Ferin Davis Anderson - 20182230"
+            },
+            {
+              "label": "Holly Zimmerman - 20177258",
+              "value": "Holly Zimmerman - 20177258"
+            },
+            {
+              "label": "Hunter Smith - 20291162",
+              "value": "Hunter Smith - 20291162"
+            },
+            {
+              "label": "Jason Melby - 20193593",
+              "value": "Jason Melby - 20193593"
+            },
+            {
+              "label": "Jennifer Trichie - 20108850",
+              "value": "Jennifer Trichie - 20108850"
+            },
+            {
+              "label": "John Walker - 20250589",
+              "value": "John Walker - 20250589"
+            },
+            {
+              "label": "Joyce Lemley - 20193797",
+              "value": "Joyce Lemley - 20193797"
+            },
+            {
+              "label": "Julianne Corum - 20288205",
+              "value": "Julianne Corum - 20288205"
+            },
+            {
+              "label": "Justin Reiten - 20165140",
+              "value": "Justin Reiten - 20165140"
+            },
+            {
+              "label": "Kyle Chadderdon - 20077267",
+              "value": "Kyle Chadderdon - 20077267"
+            },
+            {
+              "label": "Logan Heitke - 20228985",
+              "value": "Logan Heitke - 20228985"
+            },
+            {
+              "label": "Matthew Hanson - 20019383",
+              "value": "Matthew Hanson - 20019383"
+            },
+            {
+              "label": "Meghan Running - 20120633",
+              "value": "Meghan Running - 20120633"
+            },
+            {
+              "label": "Patrick Kadrlik - 20276625",
+              "value": "Patrick Kadrlik - 20276625"
+            },
+            {
+              "label": "Peter Nolan - 20086189",
+              "value": "Peter Nolan - 20086189"
+            },
+            {
+              "label": "Pierce Wayne - 20290935",
+              "value": "Pierce Wayne - 20290935"
+            },
+            {
+              "label": "Rachel Crownhart - 20186753",
+              "value": "Rachel Crownhart - 20186753"
+            },
+            {
+              "label": "Rebecca Kickert - 20214234",
+              "value": "Rebecca Kickert - 20214234"
+            },
+            {
+              "label": "Richard Carlson - 20157050",
+              "value": "Richard Carlson - 20157050"
+            },
+            {
+              "label": "Ryan Gleason - 20187531",
+              "value": "Ryan Gleason - 20187531"
+            },
+            {
+              "label": "Samuel Crofut - 20291359",
+              "value": "Samuel Crofut - 20291359"
+            },
+            {
+              "label": "Samuel Swanson - 20254150",
+              "value": "Samuel Swanson - 20254150"
+            },
+            {
+              "label": "Shanan Stodolka - 20250590",
+              "value": "Shanan Stodolka - 20250590"
+            },
+            {
+              "label": "Stacy Boone - 20152182",
+              "value": "Stacy Boone - 20152182"
+            },
+            {
+              "label": "Torbjor Schroeder - 20248744",
+              "value": "Torbjor Schroeder - 20248744"
+            },
+            {
+              "label": "Tyler Nelson - 20290892",
+              "value": "Tyler Nelson - 20290892"
+            },
+            {
+              "label": "Wambdeduta Diaz - 20248816",
+              "value": "Wambdeduta Diaz - 20248816"
+            },
+            {
+              "label": "Other",
+              "value": "__OTHER__"
+            }
+          ],
+          "applicationMethod": [
+            {
+              "label": "Basal Bark",
+              "value": "Basal Bark"
+            },
+            {
+              "label": "Broadcast",
+              "value": "Broadcast"
+            },
+            {
+              "label": "Cut-Stump",
+              "value": "Cut-Stump"
+            },
+            {
+              "label": "Foliar",
+              "value": "Foliar"
+            },
+            {
+              "label": "Spot Spray",
+              "value": "Spot Spray"
+            },
+            {
+              "label": "Other",
+              "value": "__OTHER__"
+            }
+          ],
+          "applicationUnit": [
+            {
+              "label": "Fluid Ounce",
+              "value": "Fluid Ounce"
+            },
+            {
+              "label": "Cup",
+              "value": "Cup"
+            },
+            {
+              "label": "Pint",
+              "value": "Pint"
+            },
+            {
+              "label": "Quart",
+              "value": "Quart"
+            },
+            {
+              "label": "Gallon",
+              "value": "Gallon"
+            },
+            {
+              "label": "Other",
+              "value": "__OTHER__"
+            }
+          ]
+        }
+      },
+      "id": "widget_5",
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1-1a256439765-layer-2-1a25643992d-layer-4",
+          "mainDataSourceId": "dataSource_1-1a256439765-layer-2-1a25643992d-layer-4",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "GlobalID"
+          ]
+        },
+        {
+          "dataSourceId": "dataSource_2-2",
+          "mainDataSourceId": "dataSource_2-2",
+          "rootDataSourceId": "dataSource_2",
+          "fields": [
+            "GlobalID",
+            "licensed_applicator",
+            "date_time",
+            "chemical_name",
+            "application_method",
+            "application_rate",
+            "application_unit",
+            "comments",
+            "temperature",
+            "wind_speed",
+            "wind_dir"
+          ]
+        },
+        {
+          "dataSourceId": "dataSource_2-3",
+          "mainDataSourceId": "dataSource_2-3",
+          "rootDataSourceId": "dataSource_2",
+          "fields": [
+            "GlobalID",
+            "Treatment_Area_GUID",
+            "Treatment_Application_GUID"
+          ]
+        },
+        {
+          "dataSourceId": "dataSource_3-2",
+          "mainDataSourceId": "dataSource_3-2",
+          "rootDataSourceId": "dataSource_3",
+          "fields": [
+            "time",
+            "airtf_avg",
+            "ws_ms_max",
+            "winddirc"
+          ]
+        }
+      ]
+    }
+  },
+  "widgetsManifest": {},
+  "views": {},
+  "sections": {},
+  "dialogs": {},
+  "messageConfigs": {},
+  "attributes": {
+    "portalUrl": "https://SMSCGeo.maps.arcgis.com"
+  },
+  "timestamp": 1796939290661,
+  "sharedThemeVariables": {
+    "header": {
+      "bg": "#59109e",
+      "color": "#f7fbfc"
+    },
+    "body": {
+      "bg": "#fad8a7"
+    },
+    "button": {
+      "bg": "#a1d3f0"
+    }
+  },
+  "mainLocale": "en",
+  "dataSources": {
+    "dataSource_1": {
+      "id": "dataSource_1",
+      "type": "WEB_MAP",
+      "sourceLabel": "PMP Application Tracking (Staff)",
+      "itemId": "611e8becf30944cd8ba1fef74334059e",
+      "portalUrl": "https://SMSCGeo.maps.arcgis.com"
+    },
+    "dataSource_2": {
+      "id": "dataSource_2",
+      "type": "FEATURE_SERVICE",
+      "sourceLabel": "PMP Areas and Applications",
+      "itemId": "257c974cd231446ea4bc1efef2b482df",
+      "portalUrl": "https://SMSCGeo.maps.arcgis.com",
+      "url": "https://services7.arcgis.com/fMncEbzxXVTXbCa7/arcgis/rest/services/PMP_Areas_and_Applications/FeatureServer"
+    },
+    "dataSource_3": {
+      "id": "dataSource_3",
+      "type": "FEATURE_SERVICE",
+      "sourceLabel": "WX_FeatureServer",
+      "itemId": "d66da906b6904e019733c750e60686c7",
+      "portalUrl": "https://SMSCGeo.maps.arcgis.com",
+      "url": "https://utility.arcgis.com/usrsvcs/servers/d66da906b6904e019733c750e60686c7/rest/services/Hosted/Weather_Stations_Testing/FeatureServer"
+    }
+  },
+  "pageStructure": [
+    {
+      "page_0": []
+    }
+  ]
+}
