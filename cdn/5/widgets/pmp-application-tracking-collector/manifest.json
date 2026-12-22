@@ -1,0 +1,48 @@
+{
+  "name": "pmp-application-tracking-collector",
+  "label": "PMP application collector",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.14.0",
+  "author": "Justin",
+  "description": "Facilitates tracking of chemical applications for the PMP",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 600,
+    "height": 700
+  },
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "dataActions": [],
+  "useDataSources": [
+    {
+      "name": "Treatment_Areas",
+      "label": "Treatment Areas",
+      "supportedTypes": [
+        "FEATURE_LAYER"
+      ]
+    },
+    {
+      "name": "Treatment_Applications",
+      "label": "Treatment Applications",
+      "supportedTypes": [
+        "FEATURE_LAYER"
+      ]
+    },
+    {
+      "name": "Treatment_Application_Areas",
+      "label": "Treatment Application Areas",
+      "supportedTypes": [
+        "FEATURE_LAYER"
+      ]
+    }
+  ],
+  "properties": {
+    "hasSetting": true
+  }
+}

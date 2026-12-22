@@ -1,0 +1,32 @@
+{
+  "name": "mobile-selection",
+  "label": "Mobile Selection Widget",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.14.0",
+  "author": "Justin",
+  "description": "Mobile friendly map selection",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 600,
+    "height": 700
+  },
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "dataActions": [],
+  "useDataSources": [
+    {
+      "name": "Target_Layer",
+      "label": "Target Layer",
+      "supportedTypes": [
+        "FEATURE_LAYER"
+      ]
+    }
+  ],
+  "properties": {}
+}
