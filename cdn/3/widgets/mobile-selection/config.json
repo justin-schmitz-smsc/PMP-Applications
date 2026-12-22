@@ -1,0 +1,8 @@
+{
+  "mapWidgetId": "",
+  "guidField": "globalid",
+  "defaultMode": "single",
+  "messageType": "PMP_AREA_SELECTION_CHANGE",
+  "clearMessageType": "PMP_AREA_SELECTION_CLEAR",
+  "highlightOnMap": true
+}
