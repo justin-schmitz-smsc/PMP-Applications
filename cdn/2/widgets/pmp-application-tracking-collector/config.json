@@ -1,0 +1,102 @@
+{
+    "treatmentAreas":{
+        "guidField": "GlobalID"
+    },
+    "treatmentApplications":{
+        "guidField": "GlobalID",
+        "licensedApplicatorField": "licensed_applicator",
+        "dateField": "date_time",
+        "chemicalField": "chemical_name",
+        "applicationMethodField": "application_method",
+        "applicationRateField": "application_rate",
+        "applicationUnitField": "application_unit",
+        "commentField": "comments",
+        "temperatureField": "temperature",
+        "windSpeedField": "wind_speed",
+        "windDirectionField": "wind_dir"
+
+    },
+    "applicationAreas":{
+        "guidField": "GlobalID",
+        "treatmentAreaGUIDField": "Treatment_Area_GUID",
+        "treatmentApplicationGUIDField": "Treatment_Application_GUID"
+    },
+    "weatherTable":{
+        "timeField": "time",
+        "temperatureField": "airtf_avg",
+        "windSpeedField": "ws_ms_max",
+        "windDirectionField": "winddirc"
+    },
+    "options":{
+        "chemical":[
+            {"label": "AXXE (70299-23)", "value": "AXXE (70299-23)"},
+            {"label": "Fiesta Turf Weed Killer (67702-26)", "value": "Fiesta Turf Weed Killer (67702-26)"},
+            {"label": "Finalsan (67702-8)", "value": "Finalsan (67702-8)"},
+            {"label": "Garlon 3A (62719-37)", "value": "Garlon 3A (62719-37)"},
+            {"label": "Garlon 4 (62719-40)", "value": "Garlon 4 (62719-40)"},
+            {"label": "Habitat (241-426-67690)", "value": "Habitat (241-426-67690)"},
+            {"label": "Milestone (62719-519)", "value": "Milestone (62719-519)"},
+            {"label": "Q4 Plus (2217-930)", "value": "Q4 Plus (2217-930)"},
+            {"label": "Ranger Pro (524-517)", "value": "Ranger Pro (524-517)"},
+            {"label": "Repellex (85493-3)", "value": "Repellex (85493-3)"},
+            {"label": "Rodeo (62719-324)", "value": "Rodeo (62719-324)"},
+            {"label": "RoundUP Powermax (524-549)", "value": "RoundUP Powermax (524-549)"},
+            {"label": "Spring Valley 17-0-0 plus .37 Prodiamine (53883-172)", "value": "Spring Valley 17-0-0 plus .37 Prodiamine (53883-172)"},
+            {"label": "Tordon 22K (62719-6)", "value": "Tordon 22K (62719-6)"},
+            {"label": "Transline (62719-259)", "value": "Transline (62719-259)"},
+            {"label": "Triplet SF Selective (228-312)", "value": "Triplet SF Selective (228-312)"},
+            {"label": "Other", "value": "__OTHER__"}
+        ],
+        "applicator":[
+            {"label": "Benjamin Velani - 20289686", "value": "Benjamin Velani - 20289686"},
+            {"label": "Corey Kaderlik - 20086198", "value": "Corey Kaderlik - 20086198"},
+            {"label": "Darrel Topitzhofer - 20226238", "value": "Darrel Topitzhofer - 20226238"},
+            {"label": "Devin Gehrke - 20262086", "value": "Devin Gehrke - 20262086"},
+            {"label": "Erik Meyers - 20237514", "value": "Erik Meyers - 20237514"},
+            {"label": "Ferin Davis Anderson - 20182230", "value": "Ferin Davis Anderson - 20182230"},
+            {"label": "Holly Zimmerman - 20177258", "value": "Holly Zimmerman - 20177258"},
+            {"label": "Hunter Smith - 20291162", "value": "Hunter Smith - 20291162"},
+            {"label": "Jason Melby - 20193593", "value": "Jason Melby - 20193593"},
+            {"label": "Jennifer Trichie - 20108850", "value": "Jennifer Trichie - 20108850"},
+            {"label": "John Walker - 20250589", "value": "John Walker - 20250589"},
+            {"label": "Joyce Lemley - 20193797", "value": "Joyce Lemley - 20193797"},
+            {"label": "Julianne Corum - 20288205", "value": "Julianne Corum - 20288205"},
+            {"label": "Justin Reiten - 20165140", "value": "Justin Reiten - 20165140"},
+            {"label": "Kyle Chadderdon - 20077267", "value": "Kyle Chadderdon - 20077267"},
+            {"label": "Logan Heitke - 20228985", "value": "Logan Heitke - 20228985"},
+            {"label": "Matthew Hanson - 20019383", "value": "Matthew Hanson - 20019383"},
+            {"label": "Meghan Running - 20120633", "value": "Meghan Running - 20120633"},
+            {"label": "Patrick Kadrlik - 20276625", "value": "Patrick Kadrlik - 20276625"},
+            {"label": "Peter Nolan - 20086189", "value": "Peter Nolan - 20086189"},
+            {"label": "Pierce Wayne - 20290935", "value": "Pierce Wayne - 20290935"},
+            {"label": "Rachel Crownhart - 20186753", "value": "Rachel Crownhart - 20186753"},
+            {"label": "Rebecca Kickert - 20214234", "value": "Rebecca Kickert - 20214234"},
+            {"label": "Richard Carlson - 20157050", "value": "Richard Carlson - 20157050"},
+            {"label": "Ryan Gleason - 20187531", "value": "Ryan Gleason - 20187531"},
+            {"label": "Samuel Crofut - 20291359", "value": "Samuel Crofut - 20291359"},
+            {"label": "Samuel Swanson - 20254150", "value": "Samuel Swanson - 20254150"},
+            {"label": "Shanan Stodolka - 20250590", "value": "Shanan Stodolka - 20250590"},
+            {"label": "Stacy Boone - 20152182", "value": "Stacy Boone - 20152182"},
+            {"label": "Torbjor Schroeder - 20248744", "value": "Torbjor Schroeder - 20248744"},
+            {"label": "Tyler Nelson - 20290892", "value": "Tyler Nelson - 20290892"},
+            {"label": "Wambdeduta Diaz - 20248816", "value": "Wambdeduta Diaz - 20248816"},
+            {"label": "Other", "value": "__OTHER__"}
+        ],
+        "applicationMethod":[
+            {"label": "Basal Bark", "value": "Basal Bark"},
+            {"label": "Broadcast", "value": "Broadcast"},
+            {"label": "Cut-Stump", "value": "Cut-Stump"},
+            {"label": "Foliar", "value": "Foliar"},
+            {"label": "Spot Spray", "value": "Spot Spray"},
+            {"label": "Other", "value": "__OTHER__"}
+        ],
+        "applicationUnit":[
+            {"label": "Fluid Ounce", "value": "Fluid Ounce"},
+            {"label": "Cup", "value": "Cup"},
+            {"label": "Pint", "value": "Pint"},
+            {"label": "Quart", "value": "Quart"},
+            {"label": "Gallon", "value": "Gallon"},
+            {"label": "Other", "value": "__OTHER__"}
+        ]
+    }
+}
